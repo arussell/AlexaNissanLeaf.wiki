@@ -26,15 +26,15 @@ Use your normal Amazon account details for this, that way you won’t forget the
 
 Believe it or not this next part is VERY important! Make sure that your location in the top right corner is set to `Ireland`. Yes, even if you aren’t located in Ireland, just select `Ireland`.
 
-SCREENSHOT
+[[/images/guide/1.png]]
   
 Click `Services` and then search for `Lambda`. Select `Lambda`.
 
-SCREENSHOT
+[[/images/guide/2.png]]
   
 Click `Create Function`.
 
-SCREENSHOT
+[[/images/guide/3.png]]
   
 Choose `Blueprints`.
 
@@ -44,7 +44,7 @@ Choose `alexa-skills-kit-color-expert`
 
 Click `Configure`.
 
-SCREENSHOT
+[[/images/guide/4.png]]
   
 Under `Name`, give it a nice name, `Nissan_Leaf` for example
 
@@ -54,33 +54,33 @@ Under `Role Name`, name your role, for example, `Leaf`
 
 Under `Policy Templates`, choose `Simple microservice permissions from the template list`
 
-SCREENSHOT
+[[/images/guide/5.png]]
   
 Leave this page open and go to your other open browser tab or window as you are now going to login to your Alexa Developer Console account. Make sure this is the same account you have on your Amazon Alexa device, it should be the same account details as you used before so just enter those details and login.
 
 Click on the `Alexa` tab and select `Alexa Skills Kit`.
 
-SCREENSHOT
+[[/images/guide/6.png]]
  
 Click the blue `Create Skill` button
 
-SCREENSHOT
+[[/images/guide/7.png]]
   
 Under `Skill Name`, name your skill (`Nissan_Leaf` for example) and choose the `Custom` model.
 
-SCREENSHOT
+[[/images/guide/8.png]]
   
 Choose `Start from Scratch`
  
-SCREENSHOT
+[[/images/guide/9.png]]
   
 Click on `Invocation Name`
 
-SCREENSHOT
+[[/images/guide/10.png]]
   
 In the `Invocation Name` textbox, type `my car”`or any another invocation name appropriate to you (like `the leaf`, `my leaf`, or whatever you like). This will be used to make requests to Alexa like “Alexa, ask THE LEAF to heat up” or “Alexa, ask MY CAR how many miles I have left”.
  
-SCREENSHOT
+[[/images/guide/11.png]]
   
 On the left-hand side, scroll down and select the `JSON editor`.
 
@@ -88,7 +88,7 @@ Open the folder you unzipped earlier, and drag and drop the `intentschema.json` 
 
 Click `Save Model`.
 
-SCREENSHOT
+[[/images/guide/12.png]]
   
 On the left-hand side, scroll down and select `Endpoint`.
 
@@ -96,31 +96,31 @@ Choose `AWS Lambda ARN (Amazon Resource Name)` as the endpoint
 
 Copy the `Skill ID` (you can click on Copy to Clipboard if you want) and go back to your other open AWS window.
  
-SCREENSHOT
+[[/images/guide/13.png]]
   
 Scroll down until you see `Alexa Skills Kit Trigger` and paste the Skill ID into the `Skill ID` text box.
 
-SCREENSHOT
+[[/images/guide/14.png]]
   
 Scroll down and click `Create Function`.
 
-SCREENSHOT
+[[/images/guide/15.png]]
   
 Scroll back up to the top of the page and copy the `ARN` code. Then go to the other open ADC window.
 
 Paste the ARN Code into the `Default Region` text box and click `Save Endpoints`.
 
-SCREENSHOT
+[[/images/guide/16.png]]
   
 Go to the other open AWS window.
 
 Click on `Nissan_Leaf` (or whatever you decided to call your function), then scroll down.
  
-SCREENSHOT
+[[/images/guide/17.png]]
   
 Under `Function Code` use the select Code entry type pulldown menu to select `Upload a .Zip file`
 
-SCREENSHOT
+[[/images/guide/18.png]]
   
 Click the `Upload` button and select the unpacked zip file you downloaded earlier. You’ll then see more items appear in the window.
 
@@ -128,7 +128,7 @@ Under `Runtime`, choose `Node.js 4.3`
 
 Under `Handler`, if it’s not already there, in the text box type `index.handler` then click Save.
  
-SCREENSHOT
+[[/images/guide/19.png]]
   
 Scroll down to `Environment Variables` and enter the required information. For example, under `key` enter `username` then in the box to the right enter your Nissan Connect username. Do that for the following items. I’d suggest copy and pasting both the key and the relevant information as the case of the characters is vital, like the upper case `I` in the `applicationId` key box.
 
@@ -140,21 +140,21 @@ password = [your Nissan Connect password]
 scheduledEventArn = [the arn code from the top right corner of your AWS window]
 ```
 
-SCREENSHOT
+[[/images/guide/20.png]]
   
 Scroll down and under `Basic Settings`, set the timeout to `1 minute`.
 
-SCREENSHOT
+[[/images/guide/21.png]]
   
 Click `Save` and go back to the ADC window.
 
 Click on the `Build` tab, then on the right-hand side click on the `Build Model` button, this may take a moment to do its thing, but it will notify you when it’s ready, it usually only takes a few seconds.
  
-SCREENSHOT
+[[/images/guide/22.png]]
   
 Click on the `Test` tab. Select `Development` in the `Skill testing` pulldown menu.
 
-SCREENSHOT
+[[/images/guide/23.png]]
   
 ## Here comes the fun part!
 In the Alexa Simulator text box, type a command as if you were speaking it to your Alexa Device. For example, `ask the car how much battery it has` then press enter. In just a few seconds time, if everything is working, you should get a text response and code appear, which you can ignore really, but you’ll also hear the voice of Alexa giving you the answer to your question.
@@ -172,7 +172,7 @@ This guide was written by Toby Riding based on the original guide by Matt Thomps
 
 None of this would have been possible would it not have been for the amazing Alexa coding and deciphering of the Nissan app coding by Scott Helme in the first place. We all owe you a huge debt of gratitude.
 
-Finally, raise a glass to Aaron B. Russell who fixed some nasty coding bugs and provided you with the downloadable files to make this super easy.
+Finally, raise a glass to Aaron B. Russell who made some improvements, fixed some nasty coding bugs, and provided you with the downloadable files to make this super easy.
 
 Toby Riding January 2019
 
