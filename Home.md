@@ -9,7 +9,7 @@ The purpose of this guide is to show you how to make an Alexa Skill for your Nis
 
 This guide does make a few assumptions though. First things first. Have you set up your Leaf so it can speak to your smartphone app? You have? Great! The rest will be easy. If not, then you’ll have to sort that out first. You’ll need to know your Nissan Connect username and password, this is essential. You’ll also need to know what your Amazon username and password is for your Alexa devices, this is usually the same as your normal Amazon account. Got that? Great.
 
-The last thing you’ll need is to download a small file that has been prepared for you by Aaron B. Russell, you can thank him later but for now go to - https://github.com/arussell/AlexaNissanLeaf - and click the green `Clone or download` button, then `Download ZIP`. Unzip the contents, but keep a copy of the zip file too as you'll need that later.
+The last thing you’ll need is to download a small file that has been prepared for you by Aaron B. Russell, you can thank him later but for now [download this zip file](https://github.com/arussell/AlexaNissanLeaf/archive/master.zip). Unzip the contents, but keep a copy of the zip file too as you'll need that later.
 
 Ready? Deep breath.
 
