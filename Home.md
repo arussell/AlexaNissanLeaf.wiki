@@ -122,13 +122,39 @@ Under `Function Code` use the select Code entry type pulldown menu to select `Up
 
 [[/images/guide/18.png]]
   
-Click the `Upload` button and select the unpacked zip file you downloaded earlier. You’ll then see more items appear in the window.
+Click the `Upload` button and select the zip file you downloaded earlier (the zip file itself, not the unpacked version).
+
+You’ll then see more items appear in the window, and an error saying `File not found /index.js`.
+
+[[/images/guide/19.png]]
+
+Don't panic, we'll fix that error.
+
+Click the first file in the list, then hold down the `Shift` key on your keyboard and click the last file so that they're all highlighted, like this:
+
+[[/images/guide/20.png]]
+
+Drag and drop them all onto the top folder in the list, and the list of files should look like this:
+
+[[/images/guide/21.png]]
+
+Now we'll remove the second folder called `AlexaNissanLeaf-master` as we don't need that. Right click it, and choose `Delete`.
+
+[[/images/guide/22.png]]
+
+When asked if you're sure, say yes.
+
+[[/images/guide/23.png]]
+
+The list of files should now look like this:
+
+[[/images/guide/24.png]]
 
 Under `Runtime`, choose `Node.js 4.3`
 
 Under `Handler`, if it’s not already there, in the text box type `index.handler` then click Save.
  
-[[/images/guide/19.png]]
+[[/images/guide/25.png]]
   
 Scroll down to `Environment Variables` and enter the required information. For example, under `key` enter `username` then in the box to the right enter your Nissan Connect username. Do that for the following items. I’d suggest copy and pasting both the key and the relevant information as the case of the characters is vital, like the upper case `I` in the `applicationId` key box.
 
@@ -140,21 +166,21 @@ password = [your Nissan Connect password]
 scheduledEventArn = [the arn code from the top right corner of your AWS window]
 ```
 
-[[/images/guide/20.png]]
+[[/images/guide/26.png]]
   
 Scroll down and under `Basic Settings`, set the timeout to `1 minute`.
 
-[[/images/guide/21.png]]
+[[/images/guide/27.png]]
   
 Click `Save` and go back to the ADC window.
 
 Click on the `Build` tab, then on the right-hand side click on the `Build Model` button, this may take a moment to do its thing, but it will notify you when it’s ready, it usually only takes a few seconds.
  
-[[/images/guide/22.png]]
+[[/images/guide/28.png]]
   
 Click on the `Test` tab. Select `Development` in the `Skill testing` pulldown menu.
 
-[[/images/guide/23.png]]
+[[/images/guide/29.png]]
   
 ## Here comes the fun part!
 In the Alexa Simulator text box, type a command as if you were speaking it to your Alexa Device. For example, `ask the car how much battery it has` then press enter. In just a few seconds time, if everything is working, you should get a text response and code appear, which you can ignore really, but you’ll also hear the voice of Alexa giving you the answer to your question.
