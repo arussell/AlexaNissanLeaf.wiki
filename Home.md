@@ -52,7 +52,7 @@ Under `Role`, choose `Create new role from one or more templates`
 
 Under `Role Name`, name your role, for example, `Leaf`
 
-Under `Policy Templates`, choose `Simple microservice permissions from the template list`
+Under `Policy Templates`, choose `Simple microservice permissions` from the template list
 
 [[/images/guide/5.png]]
   
@@ -78,7 +78,7 @@ Click on `Invocation Name`
 
 [[/images/guide/10.png]]
   
-In the `Invocation Name` textbox, type `my car”`or any another invocation name appropriate to you (like `the leaf`, `my leaf`, or whatever you like). This will be used to make requests to Alexa like “Alexa, ask THE LEAF to heat up” or “Alexa, ask MY CAR how many miles I have left”.
+In the `Invocation Name` textbox, type `my car`or any another invocation name appropriate to you (like `the leaf`, `my leaf`, or whatever you like). This will be used to make requests to Alexa like “Alexa, ask THE LEAF to heat up” or “Alexa, ask MY CAR how many miles I have left”.
  
 [[/images/guide/11.png]]
   
