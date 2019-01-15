@@ -174,7 +174,7 @@ None of this would have been possible would it not have been for the amazing Ale
 
 Finally, raise a glass to Aaron B. Russell who made some improvements, fixed some nasty coding bugs, and provided you with the downloadable files to make this super easy.
 
-Toby Riding January 2019
+-- Toby Riding, January 2019
 
 ## Commands
 Just like you did in the Test of your Alexa skill you can ask the car quite a few questions with a few permutations of speech. Give these a go but if it doesn’t work, don’t be afraid to ask ‘the leaf’ in a different way as it might understand what you are asking for then!
